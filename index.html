@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pavan A M · Growth Marketer & Builder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#F6F7F3;
+    --ink:#15171C;
+    --ink-soft:#444A52;
+    --ink-faint:#878E94;
+    --line:#E1E3DC;
+    --line-strong:#C9CCC2;
+    --pine:#15634A;
+    --pine-deep:#0E4A38;
+    --ochre:#C9791F;
+    --card:#FFFFFF;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--pine);color:#fff}
+  a{color:inherit;text-decoration:none}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .mono{font-family:'JetBrains Mono',monospace}
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--pine);
+  }
+
+  /* ── Nav ── */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,247,243,.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:14px 28px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .nav-name{font-family:'Bricolage Grotesque';font-weight:600;font-size:16px;letter-spacing:-.01em}
+  .nav-name span{color:var(--pine)}
+  .nav-links{display:flex;gap:26px}
+  .nav-links a{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);transition:color .2s}
+  .nav-links a:hover{color:var(--pine)}
+  @media(max-width:680px){.nav-links{display:none}}
+
+  /* ── Hero ── */
+  header{padding:96px 0 72px;border-bottom:1px solid var(--line)}
+  .hero-tag{margin-bottom:22px}
+  h1{
+    font-family:'Bricolage Grotesque';
+    font-weight:700;
+    font-size:clamp(40px,7.5vw,76px);
+    line-height:.98;
+    letter-spacing:-.03em;
+  }
+  .hero-thesis{
+    font-family:'Bricolage Grotesque';
+    font-weight:500;
+    font-size:clamp(20px,3vw,30px);
+    line-height:1.25;
+    letter-spacing:-.015em;
+    color:var(--ink-soft);
+    margin:26px 0 0;
+    max-width:30ch;
+  }
+  .hero-thesis b{color:var(--ink);font-weight:600}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;
+    font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--ink-soft);
+  }
+  .hero-meta a{display:inline-flex;align-items:center;gap:7px;transition:color .2s}
+  .hero-meta a:hover{color:var(--pine)}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--pine)}
+
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    margin-top:54px;border:1px solid var(--line);border-radius:14px;
+    background:var(--card);overflow:hidden;
+  }
+  .stat{padding:22px 22px;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat-num{font-family:'Bricolage Grotesque';font-weight:700;font-size:34px;letter-spacing:-.02em;line-height:1}
+  .stat-num .u{color:var(--ochre)}
+  .stat-lbl{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin-top:9px}
+  @media(max-width:680px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(2){border-right:0}
+    .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
+  }
+
+  /* ── Section frame ── */
+  section{padding:74px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
+  .sec-head{margin-bottom:42px}
+  .sec-head h2{
+    font-family:'Bricolage Grotesque';font-weight:600;
+    font-size:clamp(26px,4vw,38px);letter-spacing:-.02em;line-height:1.05;margin-top:12px;
+  }
+  .sec-head p{color:var(--ink-soft);max-width:60ch;margin-top:12px}
+
+  /* ── About ── */
+  .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+  .about-grid p{color:var(--ink-soft);font-size:17px;margin-bottom:18px}
+  .about-grid p b{color:var(--ink);font-weight:600}
+  .about-side{border-left:2px solid var(--pine);padding-left:20px}
+  .about-side .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin-top:18px}
+  .about-side .k:first-child{margin-top:0}
+  .about-side .v{font-size:15px;margin-top:3px}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:32px}}
+
+  /* ── Skills ── */
+  .skill-block{margin-bottom:26px}
+  .skill-block .lbl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:13px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    font-size:13.5px;padding:7px 14px;border:1px solid var(--line-strong);
+    border-radius:100px;background:var(--card);color:var(--ink-soft);transition:.2s;
+  }
+  .chip:hover{border-color:var(--pine);color:var(--pine)}
+  .chip.t{font-family:'JetBrains Mono',monospace;font-size:12px;background:transparent}
+
+  /* ── Featured ── */
+  .featured{
+    background:var(--pine-deep);color:#EAF2EE;border-radius:18px;
+    padding:40px;position:relative;overflow:hidden;
+  }
+  .featured::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:26px 26px;pointer-events:none;
+  }
+  .featured>*{position:relative;z-index:1}
+  .feat-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8FD3B8}
+  .featured h3{font-family:'Bricolage Grotesque';font-weight:700;font-size:clamp(24px,3.4vw,34px);letter-spacing:-.02em;margin:14px 0 14px;line-height:1.05}
+  .featured p{color:#C4D6CD;max-width:62ch;font-size:15.5px}
+  .feat-stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:30px}
+  .feat-stat .n{font-family:'Bricolage Grotesque';font-weight:700;font-size:30px;letter-spacing:-.02em}
+  .feat-stat .l{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#8FD3B8;margin-top:5px}
+  .feat-stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+  .feat-stack span{font-family:'JetBrains Mono',monospace;font-size:11.5px;padding:5px 11px;border:1px solid rgba(255,255,255,.2);border-radius:6px;color:#C4D6CD}
+
+  /* ── Work groups ── */
+  .group{margin-top:54px}
+  .group-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .group-head h3{font-family:'Bricolage Grotesque';font-weight:600;font-size:19px;letter-spacing:-.01em}
+  .group-head .cnt{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-faint)}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:760px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;
+    transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  }
+  .card:hover{transform:translateY(-3px);border-color:var(--line-strong);box-shadow:0 14px 30px -18px rgba(21,99,74,.4)}
+  .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}
+  .card-kind{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ochre)}
+  .badge{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--pine);border:1px solid var(--pine);border-radius:100px;padding:3px 9px}
+  .card h4{font-family:'Bricolage Grotesque';font-weight:600;font-size:20px;letter-spacing:-.01em;margin-bottom:9px}
+  .card p{color:var(--ink-soft);font-size:14.5px;margin-bottom:16px}
+  .stack{display:flex;flex-wrap:wrap;gap:7px}
+  .stack span{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faint);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:4px 9px}
+
+  /* ── Experience ── */
+  .timeline{position:relative;padding-left:28px}
+  .timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line-strong)}
+  .job{position:relative;padding-bottom:34px}
+  .job:last-child{padding-bottom:0}
+  .job::before{content:"";position:absolute;left:-27px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--pine);border:3px solid var(--paper)}
+  .job .when{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint);letter-spacing:.04em}
+  .job h4{font-family:'Bricolage Grotesque';font-weight:600;font-size:20px;letter-spacing:-.01em;margin:5px 0 2px}
+  .job .org{font-size:14px;color:var(--pine);font-weight:500;margin-bottom:9px}
+  .job p{color:var(--ink-soft);font-size:14.5px;max-width:64ch}
+
+  /* ── Education + certs ── */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  @media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}}
+  .col-lbl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:20px}
+  .item{padding:16px 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:0;padding-top:0}
+  .item h4{font-family:'Bricolage Grotesque';font-weight:600;font-size:16.5px;letter-spacing:-.01em}
+  .item .sub{font-size:13.5px;color:var(--ink-soft);margin-top:3px}
+  .item .meta{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint);margin-top:5px}
+
+  /* ── Contact ── */
+  .contact{text-align:center;padding:92px 0}
+  .contact .eyebrow{display:block;margin-bottom:18px}
+  .contact h2{font-family:'Bricolage Grotesque';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-.025em;line-height:1.02}
+  .contact h2 span{color:var(--pine)}
+  .cbtns{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:34px}
+  .btn{
+    font-family:'JetBrains Mono',monospace;font-size:13px;padding:13px 24px;border-radius:100px;
+    border:1px solid var(--ink);transition:.2s;
+  }
+  .btn.solid{background:var(--ink);color:var(--paper)}
+  .btn.solid:hover{background:var(--pine);border-color:var(--pine)}
+  .btn.ghost:hover{border-color:var(--pine);color:var(--pine)}
+
+  footer{padding:28px 0;border-top:1px solid var(--line)}
+  .foot-inner{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint)}
+
+  /* ── Reveal ── */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .card:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-name">Pavan A M<span>.</span></div>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="hero-tag eyebrow reveal">Growth Marketer · SEO · GEO · Bengaluru</div>
+    <h1 class="reveal">Pavan A M</h1>
+    <p class="hero-thesis reveal">I'm a growth marketer who <b>builds the tools</b>, turning manual SEO, GEO, and analytics work into automation that ships.</p>
+    <div class="hero-meta reveal">
+      <span><span class="dot"></span> Trupeer.ai</span>
+      <a href="https://www.linkedin.com/in/pavan-a-m-b81b81290/" target="_blank" rel="noopener">→ LinkedIn</a>
+      <a href="mailto:pavan2001m@gmail.com">→ pavan2001m@gmail.com</a>
+      <span>Bengaluru, Karnataka, IN</span>
+    </div>
+
+    <div class="stats reveal">
+      <div class="stat"><div class="stat-num">11<span class="u">+</span></div><div class="stat-lbl">Tools shipped</div></div>
+      <div class="stat"><div class="stat-num">3</div><div class="stat-lbl">Chrome extensions</div></div>
+      <div class="stat"><div class="stat-num">1</div><div class="stat-lbl">On Chrome Web Store</div></div>
+      <div class="stat"><div class="stat-num">5<span class="u">k</span></div><div class="stat-lbl">LinkedIn followers</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="eyebrow">About</div>
+        <p style="margin-top:14px"><b>I run growth at Trupeer.ai</b>, an AI platform that turns a screen recording into a polished product demo video or document. My job is to help the right people discover it, and to make our growth measurable.</p>
+        <p>What sets my work apart is that I don't stop at strategy. When a marketing workflow is slow, manual, or invisible, I build software to fix it: Chrome extensions, Python pipelines, GA4 and Search Console automations, and outreach tooling. The result is a marketing function that runs on data, not guesswork.</p>
+        <p>A core part of my GEO work is earning brand mentions inside ChatGPT and other LLM answers through Reddit. I know how to source, build, and handle Reddit presence specifically for SEO and GEO, so our brand shows up where AI assistants pull their answers from.</p>
+        <p>I work best in fast-paced environments where learning never stops, testing ideas, turning insights into action, and refining toward real, measurable growth.</p>
+      </div>
+      <div class="about-side reveal">
+        <div class="k">Role</div><div class="v">Growth Marketer, Trupeer.ai</div>
+        <div class="k">Focus</div><div class="v">SEO · GEO/AEO · Marketing analytics</div>
+        <div class="k">Builds with</div><div class="v">Python · GA4 &amp; GSC APIs · Playwright · React</div>
+        <div class="k">Based in</div><div class="v">Bengaluru, India</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Capabilities</div>
+      <h2>What I do</h2>
+    </div>
+    <div class="reveal">
+      <div class="skill-block">
+        <div class="lbl">Marketing</div>
+        <div class="chips">
+          <span class="chip">SEO</span>
+          <span class="chip">GEO / AEO</span>
+          <span class="chip">Reddit for SEO &amp; GEO</span>
+          <span class="chip">Growth Marketing</span>
+          <span class="chip">Marketing Analytics</span>
+          <span class="chip">Competitive Analysis</span>
+          <span class="chip">Content Marketing</span>
+          <span class="chip">Video Marketing</span>
+          <span class="chip">Influencer &amp; Affiliate Outreach</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <div class="lbl">Build / Tech</div>
+        <div class="chips">
+          <span class="chip t">Python</span>
+          <span class="chip t">GA4 Data API</span>
+          <span class="chip t">Search Console API</span>
+          <span class="chip t">Indexing API</span>
+          <span class="chip t">Ahrefs API</span>
+          <span class="chip t">Playwright</span>
+          <span class="chip t">React</span>
+          <span class="chip t">Node / Express</span>
+          <span class="chip t">Chrome Extensions</span>
+          <span class="chip t">Google Sheets / Slack API</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Selected work · 11 internal tools</div>
+      <h2>Tools I built for growth</h2>
+      <p>Each one removed a manual bottleneck in our SEO, GEO, or analytics workflow and turned it into something automated, measurable, and repeatable.</p>
+    </div>
+
+    <!-- Featured -->
+    <div class="featured reveal">
+      <div class="feat-tag">Featured build</div>
+      <h3>GSC Indexing Automation</h3>
+      <p>Most SEO teams still check indexing by hand. I built a Python tool that does it end-to-end in one command: read any number of URLs from a CSV, check each via the GSC URL Inspection API, pull clicks / impressions / CTR / position, flag every unindexed page, auto-submit them to the Google Indexing API, and write a colour-coded two-sheet Excel report. Hours of manual GSC work, down to about two minutes, whether 50 URLs or 5,000.</p>
+      <div class="feat-stats">
+        <div class="feat-stat"><div class="n">300+</div><div class="l">Reactions on launch</div></div>
+        <div class="feat-stat"><div class="n">99</div><div class="l">Comments</div></div>
+        <div class="feat-stat"><div class="n">22</div><div class="l">Reposts</div></div>
+        <div class="feat-stat"><div class="n">~2 min</div><div class="l">Per full run</div></div>
+      </div>
+      <div class="feat-stack">
+        <span>Python</span><span>Search Console API</span><span>Indexing API</span><span>openpyxl</span>
+      </div>
+    </div>
+
+    <!-- Group 1 -->
+    <div class="group">
+      <div class="group-head reveal"><h3>SEO &amp; GEO Automation</h3><span class="cnt">03 tools</span></div>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Python + Web dashboard</span></div>
+          <h4>SEO Automation Suite</h4>
+          <p>A seven-module suite on the Search Console API, run from a browser dashboard: Page-2 keyword finder, rank-drop alerts, weekly &amp; monthly reports, duplicate title/meta checker, indexing auto-submit, and a site-migration diagnostic, each a one-click report.</p>
+          <div class="stack"><span>Python</span><span>GSC API</span><span>Flask</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Chrome extension</span><span class="badge">Live on store</span></div>
+          <h4>AI Citation Tracker</h4>
+          <p>Monitors whether your brand and URLs get cited across ChatGPT, Claude, Gemini, and Perplexity, with smart brand-variant detection, scheduled scans, competitor alerts, and a dashboard. Published to the Chrome Web Store with its own landing page.</p>
+          <div class="stack"><span>Manifest V3</span><span>Netlify</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Chrome extension</span></div>
+          <h4>ChatGPT Query Extractor</h4>
+          <p>Opens the AI-search black box: surfaces the internal queries ChatGPT generates for a prompt and the keywords it uses to retrieve content, so content teams know exactly what to write to get cited. Exports to CSV/JSON.</p>
+          <div class="stack"><span>Manifest V3</span><span>GEO</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Group 2 -->
+    <div class="group">
+      <div class="group-head reveal"><h3>Marketing Analytics &amp; Attribution</h3><span class="cnt">04 tools</span></div>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Data pipeline</span></div>
+          <h4>Brand Awareness Tracker</h4>
+          <p>Answers one question daily: "are more people Googling our brand?" Pulls branded Search Console data (plus 18 misspelling variants), writes a finance-style six-tab Google Sheet, and posts a 9:30 AM Slack digest with WoW/MoM trends. Runs free on GitHub Actions.</p>
+          <div class="stack"><span>Python</span><span>GSC → Sheets → Slack</span><span>GitHub Actions</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">GA4 reporting</span></div>
+          <h4>Direct Traffic Tracker</h4>
+          <p>Breaks GA4's direct-traffic black box into content categories and top landing pages, with 7-day and 30-day comparisons rolled into a one-page dashboard and a multi-sheet Excel export.</p>
+          <div class="stack"><span>Python</span><span>GA4 API</span><span>pandas</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">GA4 reporting</span></div>
+          <h4>Tools Traffic Tracker</h4>
+          <p>A companion view focused on the high-value <span class="mono">/tools</span> section, with the same comparison logic, its own output, and shared authentication so both trackers run from one setup.</p>
+          <div class="stack"><span>Python</span><span>GA4 API</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">GA4 reporting</span></div>
+          <h4>LLM Traffic Tracker</h4>
+          <p>Measures how much traffic and how many users each AI assistant sends, and which pages they land on. Tracks 12 sources (ChatGPT, Perplexity, Gemini, Claude, and more); add a new LLM by dropping in its referral domain.</p>
+          <div class="stack"><span>Python</span><span>GA4 API</span><span>Config-driven</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Group 3 -->
+    <div class="group">
+      <div class="group-head reveal"><h3>Growth Ops &amp; Outreach</h3><span class="cnt">04 tools</span></div>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Python · outreach intelligence</span></div>
+          <h4>YouTube Influencer Finder</h4>
+          <p>Discovers and ranks YouTube creators for outreach, scoring each on sponsorship signals, competitor coverage, and topic relevance, while auto-rejecting brand channels, agencies, coaches, podcasts, and off-target niches.</p>
+          <div class="stack"><span>Python</span><span>YouTube Data API</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Python · link prospecting</span></div>
+          <h4>Ahrefs Affiliate Prospect Finder</h4>
+          <p>Mines a competitor's backlinks via the Ahrefs API, isolates links carrying affiliate signatures (Rewardful, FirstPromoter, PartnerStack, and more), and returns a confidence-scored, deduped list of publishers to pitch, with DR, traffic, and the exact page URL.</p>
+          <div class="stack"><span>Python</span><span>Ahrefs API</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Full-stack web app</span></div>
+          <h4>ProfileStack</h4>
+          <p>A self-hosted full-stack app for managing multiple isolated browser environments, each with its own network configuration and device profile. Built end-to-end with folders, a proxy manager, environment cloning, and activity logs.</p>
+          <div class="stack"><span>Node / Express</span><span>Playwright</span><span>React + Vite</span></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-top"><span class="card-kind">Chrome extension</span></div>
+          <h4>LinkedIn Post Counts</h4>
+          <p>Paste post URLs, get per-post likes and comments via your own session, and export a CSV that feeds the engagement tracker, built for reporting on a content program.</p>
+          <div class="stack"><span>Manifest V3</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Experience</div>
+      <h2>Where I've worked</h2>
+    </div>
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="when">MAY 2025 to PRESENT</div>
+        <h4>Growth Marketer</h4>
+        <div class="org">Trupeer.ai · Full-time · Bengaluru</div>
+        <p>Lead growth across SEO, GEO/AEO, content, and analytics for an AI demo-video and documentation platform trusted by 30K+ businesses and Fortune 100 customers. Build the in-house tooling that makes the team's growth measurable and automated.</p>
+      </div>
+      <div class="job reveal">
+        <div class="when">JAN 2025 to MAY 2025</div>
+        <h4>Growth Intern</h4>
+        <div class="org">Trupeer.ai · Bengaluru</div>
+        <p>Drove SEO optimization for organic visibility and traffic, produced value-driven content for brand awareness, and created product tutorials to help users get the most from Trupeer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION + CERTS -->
+<section id="education">
+  <div class="wrap">
+    <div class="two">
+      <div class="reveal">
+        <div class="col-lbl">Education</div>
+        <div class="item">
+          <h4>Master of Computer Applications (MCA)</h4>
+          <div class="sub">CMR Institute of Technology · Computer &amp; Information Sciences</div>
+          <div class="meta">FEB 2023 to OCT 2024 · GRADE 8.7</div>
+        </div>
+        <div class="item">
+          <h4>Bachelor of Computer Applications (BCA)</h4>
+          <div class="sub">SDC Degree College · Computer Science</div>
+          <div class="meta">JUL 2019 to SEP 2022 · GRADE 9.12</div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="col-lbl">Licenses &amp; Certifications</div>
+        <div class="item">
+          <h4>Google Ads Apps Certification</h4>
+          <div class="sub">Google</div>
+          <div class="meta">ISSUED APR 2026 · EXPIRES APR 2027</div>
+        </div>
+        <div class="item">
+          <h4>Introduction to YouTube SEO</h4>
+          <div class="sub">Simplilearn</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="border-bottom:0">
+  <div class="wrap contact reveal">
+    <span class="eyebrow">Get in touch</span>
+    <h2>Let's make growth<br><span>measurable.</span></h2>
+    <div class="cbtns">
+      <a class="btn solid" href="https://www.linkedin.com/in/pavan-a-m-b81b81290/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn ghost" href="mailto:pavan2001m@gmail.com">pavan2001m@gmail.com</a>
+      <a class="btn ghost" href="https://www.trupeer.ai" target="_blank" rel="noopener">Trupeer.ai</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span>© 2026 Pavan A M</span>
+    <span>Growth Marketer · SEO · GEO · Bengaluru, India</span>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{
+    el.style.transitionDelay = (i % 4 * 60) + 'ms';
+    io.observe(el);
+  });
+</script>
+</body>
+</html>
