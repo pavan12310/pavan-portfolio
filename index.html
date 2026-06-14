@@ -4,6 +4,26 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Pavan A M · Growth Marketer & Builder</title>
+<meta name="description" content="Pavan A M — Growth Marketer at Trupeer.ai. SEO, GEO, and marketing analytics, plus 11+ in-house tools, extensions, and automations built for growth." />
+<link rel="canonical" href="https://pavan-portfolio12.netlify.app/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://pavan-portfolio12.netlify.app/" />
+<meta property="og:title" content="Pavan A M · Growth Marketer & Builder" />
+<meta property="og:description" content="Growth Marketer at Trupeer.ai. SEO, GEO, and analytics — plus 11+ tools, extensions, and automations built for growth." />
+<meta property="og:image" content="https://pavan-portfolio12.netlify.app/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Pavan A M · Growth Marketer & Builder" />
+<meta name="twitter:description" content="Growth Marketer at Trupeer.ai. SEO, GEO, and analytics — plus 11+ tools built for growth." />
+<meta name="twitter:image" content="https://pavan-portfolio12.netlify.app/og-image.jpg" />
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2315634A'/%3E%3Ctext x='50' y='71' font-family='Georgia,serif' font-size='62' font-weight='700' fill='%23F6F7F3' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -58,7 +78,31 @@
   .nav-links{display:flex;gap:26px}
   .nav-links a{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);transition:color .2s}
   .nav-links a:hover{color:var(--pine)}
-  @media(max-width:680px){.nav-links{display:none}}
+  .nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:6px;flex-direction:column;gap:4.5px}
+  .nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);transition:.25s}
+  .nav-toggle.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .nav-toggle.open span:nth-child(2){opacity:0}
+  .nav-toggle.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  @media(max-width:680px){
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;gap:0;background:var(--paper);
+      border-bottom:1px solid var(--line);padding:6px 0;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:13px 28px;font-size:13px;border-top:1px solid var(--line)}
+    .nav-toggle{display:flex}
+  }
+
+  /* ── Hero photo ── */
+  .hero-flex{display:flex;align-items:center;gap:48px}
+  .hero-text{flex:1;min-width:0}
+  .hero-photo{flex-shrink:0;width:236px;height:236px;border-radius:50%;object-fit:cover;
+    border:1px solid var(--line);box-shadow:0 0 0 6px var(--card),0 18px 40px -22px rgba(21,99,74,.55)}
+  @media(max-width:760px){
+    .hero-flex{flex-direction:column-reverse;align-items:flex-start;gap:30px}
+    .hero-photo{width:128px;height:128px}
+  }
 
   /* ── Hero ── */
   header{padding:96px 0 72px;border-bottom:1px solid var(--line)}
@@ -228,7 +272,8 @@
 <nav>
   <div class="nav-inner">
     <div class="nav-name">Pavan A M<span>.</span></div>
-    <div class="nav-links">
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navLinks">
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -239,14 +284,19 @@
 
 <header>
   <div class="wrap">
-    <div class="hero-tag eyebrow reveal">Growth Marketer · SEO · GEO · Bengaluru</div>
-    <h1 class="reveal">Pavan A M</h1>
-    <p class="hero-thesis reveal">I'm a growth marketer who <b>builds the tools</b>, turning manual SEO, GEO, and analytics work into automation that ships.</p>
-    <div class="hero-meta reveal">
-      <span><span class="dot"></span> Trupeer.ai</span>
-      <a href="https://www.linkedin.com/in/pavan-a-m-b81b81290/" target="_blank" rel="noopener">→ LinkedIn</a>
-      <a href="mailto:pavan2001m@gmail.com">→ pavan2001m@gmail.com</a>
-      <span>Bengaluru, Karnataka, IN</span>
+    <div class="hero-flex">
+      <div class="hero-text">
+        <div class="hero-tag eyebrow reveal">Growth Marketer · SEO · GEO · Bengaluru</div>
+        <h1 class="reveal">Pavan A M</h1>
+        <p class="hero-thesis reveal">I'm a growth marketer who <b>builds the tools</b>, turning manual SEO, GEO, and analytics work into automation that ships.</p>
+        <div class="hero-meta reveal">
+          <span><span class="dot"></span> Trupeer.ai</span>
+          <a href="https://www.linkedin.com/in/pavan-a-m-b81b81290/" target="_blank" rel="noopener">→ LinkedIn</a>
+          <a href="mailto:pavan2001m@gmail.com">→ pavan2001m@gmail.com</a>
+          <span>Bengaluru, Karnataka, IN</span>
+        </div>
+      </div>
+      <img class="hero-photo reveal" src="profile.jpg" alt="Pavan A M" width="236" height="236" />
     </div>
 
     <div class="stats reveal">
@@ -512,6 +562,18 @@
 </footer>
 
 <script>
+  // Mobile menu
+  const toggle = document.getElementById('navToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', ()=>{
+    const open = links.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+  });
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>{
+    links.classList.remove('open'); toggle.classList.remove('open');
+  }));
+
+  // Scroll reveal
   const io = new IntersectionObserver((entries)=>{
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
   },{threshold:.12});
